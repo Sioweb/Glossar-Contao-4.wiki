@@ -1,0 +1,1 @@
+Glossar 4 ist der neue Entwicklungszweig für das veraltete Glossar 3 und wurde speziell für Contao 4 weiterentwickelt. 
